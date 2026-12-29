@@ -1,83 +1,64 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Outlaw Survivors | Official Website</title>
-
-    <meta name="description" content="Conheça Outlaw Survivors, um jogo independente ambientado no Velho Oeste.">
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outlaw Survivors</title>
+<meta name="description" content="Sobreviva 15 minutos no Velho Oeste amaldiçoado. Baixe de graça para Windows.">
+<meta property="og:title" content="Outlaw Survivors">
+<meta property="og:description" content="Sobreviva 15 minutos no Velho Oeste amaldiçoado. Baixe de graça para Windows.">
+<meta property="og:image" content="https://brunnomnm.github.io/outlaw-survivors-site/images/compartilhar.jpg">
+<link rel="icon" href="images/icone.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="header">
-        <a href="#" class="logo">OUTLAW <span>SURVIVORS</span></a>
+<header class="abertura">
+  <h1><img src="images/logo.webp" alt="Outlaw Survivors" width="1097" height="463"></h1>
+  <div class="chamada">
+    <p class="frase">Hordas de mortos, um revólver e 15 minutos até a Morte vir buscar você.</p>
+    <a class="placa" id="baixar" href="https://github.com/brunnomnm/outlaw-survivors-site/releases/latest/download/OutlawSurvivors.exe">Baixar para Windows</a>
+    <p class="versao" id="versao">Grátis, para Windows 10 e 11</p>
+  </div>
+</header>
 
-        <nav>
-            <a href="#sobre">O JOGO</a>
-            <a href="#galeria">GALERIA</a>
-            <a href="#download">DOWNLOAD</a>
-        </nav>
-    </header>
+<main>
+  <section class="mural" aria-labelledby="titulo-mural">
+    <h2 id="titulo-mural">Para onde você vai fugir?</h2>
+    <div class="postais">
+      <figure><img src="images/cidade.webp" alt="O cowboy enfrenta o Xerife Morto-Vivo na rua da Cidade Fantasma" loading="lazy" width="1280" height="720"><figcaption><strong>Cidade Fantasma</strong> Quando o sino da igreja toca, vem horda. Assalte o banco se tiver coragem.</figcaption></figure>
+      <figure><img src="images/canion.webp" alt="O trem fantasma passa ao lado de uma multidão de mineiros mortos-vivos" loading="lazy" width="1280" height="720"><figcaption><strong>Cânion Vermelho</strong> Uma trilha estreita, barris de pólvora e um trem que não freia.</figcaption></figure>
+      <figure><img src="images/cemiterio.webp" alt="A Coveira prende espectros com laços de arame em brasa no cemitério" loading="lazy" width="1280" height="720"><figcaption><strong>Cemitério Maldito</strong> Os túmulos que brilham guardam ouro. Ou coisa pior.</figcaption></figure>
+      <figure><img src="images/cartas.webp" alt="Três cartas para escolher ao subir de nível" loading="lazy" width="1280" height="720"><figcaption><strong>Monte sua mão</strong> Junte a arma e a passiva certas, e ela evolui no baú do chefe.</figcaption></figure>
+      <figure><img src="images/bau.webp" alt="Um baú aberto mostra cinco prêmios em rolos de caça-níquel" loading="lazy" width="1280" height="720"><figcaption><strong>Abra o baú</strong> Um, três ou cinco prêmios. O Trevo da Sorte ajuda.</figcaption></figure>
+      <figure><img src="images/morte.webp" alt="A Morte chega com a foice e o relógio de bolso" loading="lazy" width="1280" height="720"><figcaption><strong>Aos 15 minutos</strong> O relógio para. Ninguém escapou dela até hoje.</figcaption></figure>
+    </div>
+  </section>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <p class="subtitle">UMA AVENTURA NO VELHO OESTE</p>
+  <section class="balcao">
+    <div class="folha">
+      <h2>Primeira vez aqui?</h2>
+      <ol>
+        <li>Clique em <b>Baixar para Windows</b> e abra o arquivo. Não precisa instalar.</li>
+        <li>Se o Windows mostrar um aviso azul, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Ele aparece porque o jogo é novo e não tem assinatura digital paga.</li>
+        <li>Se o navegador avisar que o arquivo é pouco baixado, escolha <b>Manter</b>.</li>
+      </ol>
+      <h2>Já joga?</h2>
+      <p>O jogo se atualiza sozinho. Quando sair uma versão nova, ela baixa enquanto você está no menu e aparece o botão <b>Reiniciar agora</b>. Seu ouro, recordes e personagens continuam salvos.</p>
+      <p>Se a sua versão não mostra o número no canto do menu, ela é antiga: baixe de novo por aqui, só desta vez.</p>
+    </div>
+    <div class="folha" id="novidades" aria-live="polite">
+      <h2>O que mudou</h2>
+      <p id="sem-notas">Procurando as novidades…</p>
+    </div>
+  </section>
+</main>
 
-                <h1>OUTLAW<br>SURVIVORS</h1>
+<footer>
+  <p>Outlaw Survivors, um jogo independente de Brunno Matheus.</p>
+  <p><a href="https://github.com/brunnomnm/outlaw-survivors-site/releases">Todas as versões</a></p>
+</footer>
 
-                <p class="description">
-                    Prepare-se para sobreviver.
-                    O Oeste não perdoa os fracos.
-                </p>
-
-                <a href="#download" class="btn">
-                    CONHEÇA O JOGO
-                </a>
-            </div>
-        </section>
-
-        <section id="sobre" class="section">
-            <p class="section-label">A EXPERIÊNCIA</p>
-            <h2>O QUE É OUTLAW SURVIVORS?</h2>
-
-            <p>
-                Um jogo independente em desenvolvimento.
-                Em breve, mais informações sobre essa aventura
-                pelo Velho Oeste.
-            </p>
-        </section>
-
-        <section id="galeria" class="section gallery">
-            <p class="section-label">IMAGENS DO JOGO</p>
-            <h2>GALERIA</h2>
-
-            <p>Em breve, imagens e novidades do jogo.</p>
-        </section>
-
-        <section id="download" class="section download">
-            <p class="section-label">PREPARE-SE, OUTLAW</p>
-            <h2>DOWNLOAD</h2>
-
-            <p>A primeira versão do jogo estará disponível em breve.</p>
-
-            <button class="btn" disabled>
-                DOWNLOAD EM BREVE
-            </button>
-
-            <p class="version">VERSÃO 0.1.0 — EM DESENVOLVIMENTO</p>
-        </section>
-    </main>
-
-    <footer>
-        <p>© 2026 OUTLAW SURVIVORS. TODOS OS DIREITOS RESERVADOS.</p>
-        <p>UM PROJETO INDEPENDENTE.</p>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
