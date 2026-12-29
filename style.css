@@ -1,6 +1,6 @@
 /* As cores e texturas vêm do próprio jogo: parede de tábuas, papel, placas de madeira. */
-@font-face { font-family: 'Rye'; src: url('fontes/titulo.woff2') format('woff2'); font-display: swap; }
-@font-face { font-family: 'Zilla Slab'; src: url('fontes/texto.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Rye'; src: url('titulo.woff2') format('woff2'); font-display: swap; }
+@font-face { font-family: 'Zilla Slab'; src: url('texto.woff2') format('woff2'); font-display: swap; }
 
 :root {
   --noite: #1d0f0b;
@@ -16,7 +16,7 @@
 * { box-sizing: border-box; margin: 0; }
 
 body {
-  background: var(--noite) url('images/parede.webp') top center / max(100%, 1200px) repeat-y;
+  background: var(--noite) url('parede.webp') top center / max(100%, 1200px) repeat-y;
   color: #f6e6c8;
   font: 500 1.1875rem/1.55 var(--texto);
 }
@@ -40,7 +40,7 @@ a { color: var(--ouro); }
   background:
     linear-gradient(to bottom, transparent 78%, var(--noite)),
     linear-gradient(to right, rgb(29 15 11 / .62), transparent 52%),
-    url('images/fundo.webp') top center / 100% auto no-repeat;
+    url('fundo.webp') top center / 100% auto no-repeat;
 }
 
 /* o logo separado só é usado no celular */
@@ -62,7 +62,7 @@ a { color: var(--ouro); }
   margin: 2.6rem 0 .9rem;
   padding: .55rem .9rem .7rem;
   border: 22px solid transparent;
-  border-image: url('images/botao.png') 22 fill / 22px;
+  border-image: url('botao.png') 22 fill / 22px;
   image-rendering: pixelated;
   color: #ffe9bf;
   font: 400 clamp(1.2rem, 5.4vw, 1.75rem)/1 var(--titulo);
@@ -86,12 +86,12 @@ a { color: var(--ouro); }
 .placa::after { right: 14px; }
 
 .placa:hover, .placa:focus-visible {
-  border-image-source: url('images/botao_foco.png');
+  border-image-source: url('botao_foco.png');
   transform: rotate(.8deg);
 }
 
 .placa[aria-disabled=true] {
-  border-image-source: url('images/botao_desliga.png');
+  border-image-source: url('botao_desliga.png');
   color: #c9b79c;
   pointer-events: none;
 }
@@ -144,7 +144,7 @@ a { color: var(--ouro); }
 
 .folha {
   padding: 3rem clamp(1.8rem, 5vw, 3.4rem) 3.2rem;
-  background: url('images/folha.png') center / 100% 100% no-repeat;
+  background: url('folha.png') center / 100% 100% no-repeat;
   image-rendering: pixelated;
   color: var(--tinta);
   filter: drop-shadow(7px 10px 0 rgb(0 0 0 / .38));
@@ -173,7 +173,7 @@ footer { padding: 2rem 5vw 3rem; text-align: center; font-size: 1.05rem; backgro
       linear-gradient(to bottom, transparent 80%, var(--noite)),
       linear-gradient(to bottom, #2b1c30 17%, transparent 34%),
       linear-gradient(to top, rgb(29 15 11 / .75), transparent 45%),
-      url('images/fundo_celular.webp') 38% bottom / auto 86% no-repeat #2b1c30;
+      url('fundo_celular.webp') 38% bottom / auto 86% no-repeat #2b1c30;
   }
   .abertura h1 { position: static; width: min(88vw, 440px); height: auto; overflow: visible; clip-path: none; margin-inline: auto; }
   .postais figure:nth-child(even) { margin-top: 0; }
