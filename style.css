@@ -40,7 +40,7 @@ a { color: var(--ouro); }
   background:
     linear-gradient(to bottom, transparent 78%, var(--noite)),
     linear-gradient(to right, rgb(29 15 11 / .62), transparent 52%),
-    url('fundo.webp') top center / 100% auto no-repeat;
+    url('capa.webp') top center / 100% auto no-repeat;
 }
 
 /* o logo separado só é usado no celular */
@@ -171,9 +171,8 @@ footer { padding: 2rem 5vw 3rem; text-align: center; font-size: 1.05rem; backgro
     justify-content: space-between;
     background:
       linear-gradient(to bottom, transparent 80%, var(--noite)),
-      linear-gradient(to bottom, #2b1c30 17%, transparent 34%),
       linear-gradient(to top, rgb(29 15 11 / .75), transparent 45%),
-      url('fundo_celular.webp') 38% bottom / auto 86% no-repeat #2b1c30;
+      url('capa_celular.webp') center bottom / auto 100% no-repeat #2b1c30;
   }
   .abertura h1 { position: static; width: min(88vw, 440px); height: auto; overflow: visible; clip-path: none; margin-inline: auto; }
   .postais figure:nth-child(even) { margin-top: 0; }
